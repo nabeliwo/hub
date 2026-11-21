@@ -23,6 +23,7 @@ export const tagMap = {
 
   // game
   switch: 'Nintendo Switch',
+  switch2: 'Nintendo Switch 2',
   ps4: 'Play Station 4',
   ps5: 'Play Station 5',
   zelda: 'ゼルダの伝説',
