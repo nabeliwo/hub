@@ -80,7 +80,7 @@ export async function getBestBuy(pathname: string): Promise<BestBuy | null> {
     }
 
     return { ...metaData, content, description: getDescription(originalContent), slug: pathname }
-  } catch (e) {
+  } catch {
     return null
   }
 }

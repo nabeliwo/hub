@@ -52,7 +52,7 @@
     "@vitejs/plugin-react": "^5.1.4",
     "@vitest/ui": "^4.0.18",
     "date-fns": "^4.1.0",
-    "eslint": "^8",
+    "eslint": "^9.39.5",
     "eslint-config-next": "16.1.6",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-import": "^2.32.0",
@@ -72,9 +72,10 @@
     "vitest": "^4.0.18"
   },
   "simple-git-hooks": {
-    "pre-commit": "./node_modules/.bin/lint-staged"
+    "pre-commit": "./node_modules/.bin/lint-staged --concurrent false"
   },
   "lint-staged": {
+    "*.{js,jsx,mjs,cjs,ts,tsx}": "eslint --fix",
     "*": "prettier --write --ignore-unknown"
   },
   "engines": {

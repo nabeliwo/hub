@@ -70,7 +70,7 @@ export async function getBlog(pathname: string): Promise<Blog | null> {
     }
 
     return { ...metaData, content, slug: pathname }
-  } catch (e) {
+  } catch {
     return null
   }
 }
