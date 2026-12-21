@@ -1,5 +1,5 @@
 import { SpeedInsights } from '@vercel/speed-insights/next'
-import { Suspense, type PropsWithChildren, type ReactNode } from 'react'
+import { type PropsWithChildren, type ReactNode } from 'react'
 
 import GoogleAnalytics from '@/components/functional/GoogleAnalytics'
 import { Footer } from '@/components/layout/Footer'
@@ -39,9 +39,7 @@ export default function RootLayout({ dialog, children }: PropsWithChildren<Props
     <html lang="ja">
       {hasGaTagId && (
         <head>
-          <Suspense>
-            <GoogleAnalytics />
-          </Suspense>
+          <GoogleAnalytics />
         </head>
       )}
 

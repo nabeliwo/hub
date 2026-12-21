@@ -1,21 +1,10 @@
-'use client'
-
-import { usePathname, useSearchParams } from 'next/navigation'
 import Script from 'next/script'
-import { useEffect } from 'react'
 
-import { GA_TAG_ID, pageview } from '@/lib/gtag'
+import { GA_TAG_ID } from '@/lib/gtag'
 
+// クライアント遷移ごとの page_view は自前で送らない。
+// GA4 の拡張計測（ブラウザの履歴イベントに基づくページの変更）が送るので、自前で送ると重複の元になる
 export function GoogleAnalytics() {
-  const pathname = usePathname()
-  const searchParams = useSearchParams()
-
-  useEffect(() => {
-    const url = pathname + searchParams.toString()
-
-    pageview(url)
-  }, [pathname, searchParams])
-
   return (
     <>
       <Script strategy="lazyOnload" src={`https://www.googletagmanager.com/gtag/js?id=${GA_TAG_ID}`} />
@@ -24,9 +13,7 @@ export function GoogleAnalytics() {
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', '${GA_TAG_ID}', {
-            page_path: window.location.pathname,
-          });
+          gtag('config', '${GA_TAG_ID}');
         `}
       </Script>
     </>
