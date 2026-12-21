@@ -37,19 +37,19 @@ Google Maps を使うのでも良かったのですが、立てたピンに対�
 
 ということで技術スタックは以下のように選びました。
 
-| 種類 | ライブラリ |
-| --- | --- |
-| フレームワーク | TanStack Start |
-| ホスティング / 実行環境 | Cloudflare Workers |
-| データベース | Cloudflare D1 (SQLite) |
-| ORM | Drizzle ORM |
-| 地図描画 | MapLibre GL JS |
-| 地図タイル | OpenFreeMap (positron) |
-| 施設検索 | Google Places API (New) |
-| 認証 | Better Auth + Google OAuth |
-| スタイリング | Tailwind CSS + shadcn/ui |
-| ビルド | Vite |
-| テスト | Vitest |
+| 種類                    | ライブラリ                 |
+| ----------------------- | -------------------------- |
+| フレームワーク          | TanStack Start             |
+| ホスティング / 実行環境 | Cloudflare Workers         |
+| データベース            | Cloudflare D1 (SQLite)     |
+| ORM                     | Drizzle ORM                |
+| 地図描画                | MapLibre GL JS             |
+| 地図タイル              | OpenFreeMap (positron)     |
+| 施設検索                | Google Places API (New)    |
+| 認証                    | Better Auth + Google OAuth |
+| スタイリング            | Tailwind CSS + shadcn/ui   |
+| ビルド                  | Vite                       |
+| テスト                  | Vitest                     |
 
 普段は Next.js + Rails API で開発することが多いので、なかなか新鮮でした。  
 登録・更新処理は僕だけが行うアプリケーションなので、DB を使うとしてもランニングコストを無料に収めるのは守りたかったところです。Cloudflare Workers / D1 の無料枠、Google Places の SKU 単位の無料枠にすべて収まるようにできたのは良かったです。

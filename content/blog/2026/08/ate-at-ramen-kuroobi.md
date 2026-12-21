@@ -8,7 +8,7 @@ image: '/images/blog/2026/08/ate-at-ramen-kuroobi/thumbnail.jpg'
 alt: '四角いプリンとカフェラテが並んでいる。'
 ---
 
-- [利尻昆布ラーメン くろおび 六本木店 - 六本木/ラーメン | 食べログ](https://tabelog.com/tokyo/A1307/A130701/13271908/)  
+- [利尻昆布ラーメン くろおび 六本木店 - 六本木/ラーメン | 食べログ](https://tabelog.com/tokyo/A1307/A130701/13271908/)
 - [Takeda & Co. / TOPページ](https://www.konburamen.jp/)
 
 六本木のこのあたり、ラーメン屋が多くてどのお店も並んでいて悩んでいたのだけれど、このお店は比較的入りやすかった。  
