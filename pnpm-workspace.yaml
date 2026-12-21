@@ -1,0 +1,6 @@
+# どれも OS 別のバイナリを optionalDependencies で受け取るか、同じ処理を prepare で
+# 済ませているので、インストール時スクリプトを実行する必要がない
+ignoredBuiltDependencies:
+  - esbuild
+  - sharp
+  - simple-git-hooks
