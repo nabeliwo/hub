@@ -47,6 +47,7 @@ export const tagMap = {
   sao: 'ソードアート・オンライン',
 
   // others
+  art: '芸術',
   'input-routine': 'インプット・ルーティン',
 }
 

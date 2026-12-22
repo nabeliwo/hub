@@ -3,7 +3,7 @@ title: '『芸術起業論』を読んだ'
 description: '歴史と文脈なんだな～を学びました。'
 date: '2026-04-22'
 category: 'book'
-tags: ['input-routine']
+tags: ['input-routine', 'art']
 image: ''
 alt: ''
 ---

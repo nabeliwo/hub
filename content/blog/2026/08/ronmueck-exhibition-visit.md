@@ -3,7 +3,7 @@ title: 'ロン・ミュエク展に行った'
 description: '真正面から素敵でかっこいい作品でした。'
 date: '2026-08-15'
 category: 'diary'
-tags: []
+tags: ['art']
 image: '/images/blog/2026/08/ronmueck-exhibition-visit/01.jpg'
 alt: 'とても大きな顔だけの彫刻。男性が寝ている顔。髭の一本一本に至るまで精緻に表現されている。'
 ---

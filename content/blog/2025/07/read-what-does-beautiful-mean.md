@@ -3,7 +3,7 @@ title: '『「美しい」ってなんだろう? 美術のすすめ』を読ん�
 description: ''
 date: '2025-07-14'
 category: 'book'
-tags: ['input-routine']
+tags: ['input-routine', 'art']
 image: ''
 alt: ''
 ---

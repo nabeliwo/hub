@@ -3,7 +3,7 @@ title: '記憶汚染展に行った'
 description: '記憶が汚染されました。'
 date: '2026-08-15'
 category: 'diary'
-tags: []
+tags: ['art']
 image: '/images/blog/2026/08/kiokuosen-visit/01.jpg'
 alt: 'キャンパスに油絵で描かれた絵。学校の廊下のようなところで女生徒が立っている。顔は塗りつぶされている。'
 ---
